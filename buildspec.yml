@@ -1,18 +1,12 @@
-version: 0.1
+version: 0.2
 
 phases:
-  pre_build:
-    commands:
-      - npm install
-      - npm test
   build:
     commands:
-      - npm run webpack
+      - echo "Static portfolio portal; no compile step."
 artifacts:
   files:
     - index.html
-    - favicon.ico
-    - Paulo-Roberto-Francisco-Junior.pdf
-    - styles/main.css
-    - images/*
-    - dist/bundle.js
+    - favicon.svg
+    - css/**/*
+    - ficha-de-detetive/**/*
