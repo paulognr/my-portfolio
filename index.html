@@ -1,100 +1,161 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
-    <meta charset="utf-8">
-    <title>Paulo Gnr : Serverless</title>
-    <link rel="stylesheet" href="styles/main.css"/>
-
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"/>
-
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat"/>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cardo"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paulo Roberto Francisco Júnior · Portfólio</title>
+  <meta name="description" content="Portal de entrada do portfólio de Paulo Roberto Francisco Júnior, atualizado para 2026.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,560&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-    <main class="overflow--auto">
-        <h1 class="color--skyBlue section__heading--largest">
-            PAULO OI NPM
-        </h1>
-
-        <ul class="section--social">
-
-            <!--Links to relevant professional social media & resume -->
-            <!-- See: http://fontawesome.io/icons/#brand for more -->
-
-            <!-- Link to Linked In profile -->
-            <li class="socialWrapper">
-                <a class="color--skyBlue social"
-                   title="LinkedIn Profile"
-                   target="_blank"
-                   href="https://www.linkedin.com/in/paulognr/">
-                    <i class="fa fa-linkedin"></i>
-                </a>
-            </li>
-
-            <!-- Link to GitHub profile -->
-            <li class="socialWrapper color--skyBlue">
-                <a class="social color--skyBlue"
-                   title="GitHub Profile"
-                   target="_blank"
-                   href="https://www.github.com/paulognr">
-                    <i class="fa fa-github"></i>
-                </a>
-            </li>
-
-            <!-- Link to resume, probably a .pdf -->
-            <li class="socialWrapper">
-                <a class="social color--skyBlue"
-                   title="Resume"
-                   href="Paulo-Roberto-Francisco-Junior.pdf">
-                    <i class="fa fa-file-text"></i>
-                </a>
-            </li>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <strong>Paulo Roberto Francisco Júnior</strong>
+        <span>Portal do portfólio · 2026</span>
+      </a>
+      <nav aria-label="Principal">
+        <ul class="nav-links">
+          <li><a href="#ficha">Ficha de Detetive</a></li>
+          <li><a href="#github">GitHub</a></li>
+          <li><a href="ficha-de-detetive/privacidade.html">Privacidade</a></li>
+          <li><a href="ficha-de-detetive/suporte.html">Suporte</a></li>
         </ul>
-    </main>
+      </nav>
+    </div>
+  </header>
 
-    <section class="background--skyBlue section">
-        <h2 class="color--cloud margin--none section__text--centered">
-            Portfolio
-        </h2>
+  <main id="conteudo">
+    <section class="hero wrap">
+      <p class="kicker">Entrada · 2026</p>
+      <h1>Um portal novo para o portfólio.</h1>
+      <p class="hero-lead">
+        Esta é a página de entrada de Paulo Roberto Francisco Júnior.
+        O site anterior ficou para trás. Daqui você chega ao trabalho público
+        e ao app Ficha de Detetive.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#ficha">Ver o app</a>
+        <a class="btn btn-secondary" href="https://github.com/paulognr" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/paulognr/" rel="noopener noreferrer">LinkedIn</a>
+      </div>
     </section>
 
-    <div id="example-work"></div>
-
-    <section class="background--skyBlue section">
-        <h2 class="color--cloud margin--none section__text--centered">
-            About Me
-        </h2>
-    </section>
-
-    <section class="section section--alignCentered section--description">
-        <p class="color--darkgrey section__description">
-            I am learning to code in the cloud! I like to work hard and learn new things.
-            I want to work for a company that will pay me to code in the cloud!
-        </p>
-
-        <div class="background--skyBlue modal--closed">
-            <span class="color--cloud modal__closeButton">
-              <i class="fa fa-window-close-o"></i>
-            </span>
-            <img alt="example screenshot of a project involving code"
-                 class="modal__image"
-                 src="images/example1.png"/>
-            <div class="color--cloud modal__text">
-                <h2 class="modal__title">
-                    Work Example Name
-                </h2>
-                <a class="color--skyBlue modal__link"
-                   href="#">
-                    Check it out
-                </a>
-                <p class="modal__description">
-                    A long description of the work in question.
-                </p>
-            </div>
+    <section class="section wrap" id="ficha">
+      <article class="app-feature">
+        <div>
+          <p class="kicker">App original</p>
+          <h2>Ficha de Detetive</h2>
+          <p>
+            Bloco de dedução offline para jogos de mistério na mesa.
+            Você marca o que já sabe, acompanha palpites e guarda notas
+            sem papel. Os modelos inclusos são originais. A mesa também
+            pode criar, editar, importar e compartilhar as próprias listas.
+          </p>
+          <ul class="chips">
+            <li>Funciona offline</li>
+            <li>Sem login</li>
+            <li>2 a 6 jogadores</li>
+            <li>Marcas ✕ / ✓ / ?</li>
+            <li>Véu Esconder</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="ficha-de-detetive/index.html">Página do app</a>
+            <a class="btn btn-secondary" href="ficha-de-detetive/privacidade.html" style="color:#f4e8c8;border-color:#3a332b;">Privacidade</a>
+            <a class="btn btn-secondary" href="ficha-de-detetive/suporte.html" style="color:#f4e8c8;border-color:#3a332b;">Suporte</a>
+          </div>
         </div>
+        <div class="sheet" aria-hidden="true">
+          <div class="sheet-top">
+            <span>Mansão Clássica</span>
+            <span>Ficha</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Eu</th>
+                <th>Ana</th>
+                <th>Leo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>A Herdeira</td>
+                <td class="mark-yes">✓</td>
+                <td class="mark-no">✕</td>
+                <td class="mark-no">✕</td>
+              </tr>
+              <tr>
+                <td>O Mordomo</td>
+                <td class="mark-no">✕</td>
+                <td class="mark-maybe">?</td>
+                <td class="mark-no">✕</td>
+              </tr>
+              <tr>
+                <td>Castiçal de bronze</td>
+                <td class="mark-no">✕</td>
+                <td class="mark-yes">✓</td>
+                <td class="mark-no">✕</td>
+              </tr>
+              <tr>
+                <td>Biblioteca</td>
+                <td class="mark-maybe">?</td>
+                <td class="mark-no">✕</td>
+                <td class="mark-no">✕</td>
+              </tr>
+              <tr>
+                <td>Torre do relógio</td>
+                <td class="mark-no">✕</td>
+                <td class="mark-no">✕</td>
+                <td class="mark-yes">✓</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
     </section>
 
-    <script type="text/javascript" src="dist/bundle.js"></script>
+    <section class="section wrap" id="github">
+      <h2>Trabalho público</h2>
+      <p class="section-copy">
+        Os repositórios abertos estão no GitHub. Abaixo, alguns projetos públicos
+        com a descrição que já aparece lá.
+      </p>
+      <div class="repo-grid">
+        <a class="repo-card" href="https://github.com/paulognr/byejob" rel="noopener noreferrer">
+          <h3>byejob</h3>
+          <p>Extensão para Chrome para controlar o horário de sair do trabalho.</p>
+        </a>
+        <a class="repo-card" href="https://github.com/paulognr/kiro-aws-cert-steering" rel="noopener noreferrer">
+          <h3>kiro-aws-cert-steering</h3>
+          <p>Guias de estudo para certificações AWS com o Kiro CLI.</p>
+        </a>
+        <a class="repo-card" href="https://github.com/paulognr/twitch-serverless" rel="noopener noreferrer">
+          <h3>twitch-serverless</h3>
+          <p>Painel da Twitch.</p>
+        </a>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/paulognr" rel="noopener noreferrer">Ver todos no GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Paulo Roberto Francisco Júnior · 2026</p>
+      <p>
+        <a href="ficha-de-detetive/privacidade.html">Privacidade do app</a>
+        ·
+        <a href="ficha-de-detetive/suporte.html">Suporte do app</a>
+      </p>
+    </div>
+  </footer>
 </body>
 </html>
