@@ -10,8 +10,12 @@ O site pode ser publicado em hospedagem estática, como o bucket S3 por trás do
 - `/ficha-de-detetive/` — página do app Ficha de Detetive
 - `/ficha-de-detetive/privacidade.html` — política de privacidade
 - `/ficha-de-detetive/suporte.html` — suporte
+- `/hodl-rush/privacy.html` — privacy policy (English)
+- `/hodl-rush/support.html` — support (English)
+- `/hodl-rush/privacidade.html` — política de privacidade (pt-BR)
+- `/hodl-rush/suporte.html` — suporte (pt-BR)
 
-Essas URLs de privacidade e suporte existem para a publicação do app nas lojas.
+Essas URLs de privacidade e suporte existem para a publicação dos apps nas lojas.
 
 ## Como abrir localmente
 
@@ -25,4 +29,4 @@ Depois abra `http://127.0.0.1:8000/`.
 
 ## Publicação
 
-Envie os arquivos estáticos (`index.html`, `css/`, `favicon.svg` e `ficha-de-detetive/`) para a hospedagem. Não é necessário Node, Webpack nem Lambda.
+Envie os arquivos estáticos (`index.html`, `css/`, `favicon.svg`, `ficha-de-detetive/` e `hodl-rush/`) para a hospedagem. Não é necessário Node, Webpack nem Lambda.

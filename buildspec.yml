@@ -10,3 +10,4 @@ artifacts:
     - favicon.svg
     - css/**/*
     - ficha-de-detetive/**/*
+    - hodl-rush/**/*
